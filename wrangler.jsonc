@@ -3,8 +3,9 @@
   "name": "pixelstub-backend",
   "main": "src/index.ts",
   "compatibility_date": "2026-06-20",
+  "workers_dev": true,
   "vars": {
-    "ALLOWED_ORIGIN": "http://localhost:5173",
+    "ALLOWED_ORIGIN": "https://pixelstub.pages.dev",
     "UPSTREAM_BASE_URL": "https://dummyimage.com"
   },
   "observability": {
